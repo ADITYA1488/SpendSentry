@@ -1,0 +1,79 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #101214;
+  color: #f3f4f6;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 32px 6%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292d32;
+  padding-bottom: 22px;
+}
+
+.header h1 {
+  font-size: 25px;
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+.header span,
+.eyebrow {
+  color: #9299a3;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.welcome {
+  max-width: 750px;
+  margin: 120px auto;
+}
+
+.welcome h2 {
+  font-size: clamp(36px, 6vw, 58px);
+  letter-spacing: -2px;
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.welcome > p:not(.eyebrow) {
+  color: #a5abb4;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.connection {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 35px;
+  padding: 15px;
+  border: 1px solid #30353b;
+  border-radius: 9px;
+  width: fit-content;
+  color: #c4cad2;
+  font-size: 13px;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #e05252;
+}
+
+.status-dot.online {
+  background: #35c77a;
+}
